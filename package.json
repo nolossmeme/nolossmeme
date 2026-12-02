@@ -23,11 +23,11 @@
     "test:regression": "pnpm --filter @nolossmeme/sdk build && cd contracts && cargo test --workspace regression && cd .. && pnpm --filter @nolossmeme/sdk --filter @nolossmeme/web --filter @nolossmeme/keeper exec vitest run -t regression"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "husky": "^9.1.7",
     "lint-staged": "^16.1.2",
-    "prettier": "^3.6.2"
+    "prettier": "^3.10.1"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,mjs,json,md,yml,yaml,css,html}": "prettier --write",

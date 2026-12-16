@@ -15,13 +15,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.19.2",
-    "eslint": "^10.14.0",
-    "eslint-plugin-sonarjs": "^4.2.2",
-    "hyperframes": "0.9.46",
-    "playwright": "^1.65.0",
-    "tsx": "^4.23.15",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "hyperframes": "0.10.40",
+    "playwright": "^1.66.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.75.0"
   }
 }
